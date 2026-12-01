@@ -7,7 +7,7 @@ OUT = ROOT / "_site"
 BASE = "https://wooabeach.wooahouse.com"
 SITE = "우아해수욕장"
 ICON = "🏖️"
-NAVER_TOKEN = ""  # 네이버 서치어드바이저 소유확인 메타 태그 값
+NAVER_TOKEN = "6ed94d3a4563352f17c78220ed8f90cab9e8961f"  # 네이버 서치어드바이저 소유확인 메타 태그 값
 esc = html.escape
 
 NAV = [("해수욕장", "/beach/"), ("지역", "/region/"), ("이용객 순위", "/rank/"), ("안내", "/about/")]
